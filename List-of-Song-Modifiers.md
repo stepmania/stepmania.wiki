@@ -9,13 +9,13 @@ Unless otherwise specified, all functions are assumed to take (float) value, (fl
 | ----------- | ------------- | ------------------ | ----------- |
 | NoteSkin | NoteSkin | (string) the name of the noteskin | Changes the noteskin. (Probably can't be applied during a song.) |
 
-## SPEED
+## HI-SPEED
 
 | Name | Function name | Description |
 | ----------- | ------------- | ----------- |
-| XMod | XMod | (default) Change the speed of arrows by a decimal value. Possible maximum SPEED is 10x on some themes and 8x on most themes. (Default: 1x, Usually have x1, x0.5, x0.25, x0.1 or x0.05 increments on some themes) |
+| XMod | XMod | (default) Change the speed of arrows by a decimal value. Possible maximum HI-SPEED is 10x on some themes and 8x on most themes. (Default: 1x, Usually have x1, x0.5, x0.25, x0.1 or x0.05 increments on some themes) |
 | CMod | CMod | Short for "Constant Mod", this allows you to set a constant speed for arrows. The song bpm, speed changes and stops are ignored. |
-| MMod | MMod | Set a maximum speed for arrows based on the song's DISPLAYBPM. If a song has a variable BPM it will match the maximum BPM. Meaning if your MMod is m600 and the song goes from 150 to 300 bpm, the arrows will have a scroll speed from 300-600. |
+| MMod | MMod | Set a maximum HI-SPEED for arrows based on the song's DISPLAYBPM. If a song has a variable BPM it will match the maximum BPM. Meaning if your MMod is m600 and the song goes from 150 to 300 bpm, the arrows will have a scroll speed from 300-600. |
 | Random Speed | RandomSpeed | Unknown.
 
 ## Perspective
@@ -28,7 +28,7 @@ Unless otherwise specified, all functions are assumed to take (float) value, (fl
 | Distant | Distant | The notefield is tilted away from the player, but on a lesser angle. |
 | (not selectable by player) | Skew | Skew is one of the mods for controlling the perspective.<br>Skew moves the vanishing point for the note field away from the center of the screen.<br>Skew has no effect in single mode if Center1Player is true.<br>Skew has no effect in double mode. |
 
-## Acceleration
+## Scroll actions
 
 Normal: Notes moves at the same speed.
 
@@ -42,7 +42,7 @@ Expand: Notes get closer and farther like a spring.
 
 Boomerang: Notes fly in from the top (or bottom if reverse), decelerate towards the bottom, then reverse and accelerate back towards the note field.
 
-## Effects
+## Scroll Effects
 
 Most effects can be amplified if you use them in the #ATTACKS field in a simfile. They can also be stacked.
 
@@ -118,7 +118,7 @@ Big: Adds notes on 1/8th beats.
 
 Could someone add descriptions for the rest of the moddifiers in this section please? Thanks.
 
-## SCROLL
+## Scroll Direction
 
 Normal: Notes come from bottom to top.
 
@@ -202,7 +202,7 @@ Attack Mines: Hitting negative notes adds a random modifier during gameplay that
 | 4 LIVES (Only on some themes) | Battery + 4 lives | The song ends on 4 missteps. This is an option for advanced players. Count as HARD CLEAR. |
 | RISKY (Only on some themes) | Battery + 1 life | Getting a single misstep will fail the song. Count as HARD CLEAR. |
 
-**Note**: Some themes have this option in Player Options instead of Song Options, and some themes enable hard clear. Also, may change the options depending on theme.
+**Note**: Some themes have this option in Player Options instead of Song Options, and some themes enable hard clear. Also, may change the options depending on theme. FLARE GAUGE levels are not implemented yet.
 
 ## Gauge Drain
 
