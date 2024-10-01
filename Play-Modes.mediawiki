@@ -22,7 +22,7 @@ Some themes uses this default mode and don't be changed, and some themes use dif
 '''Note for themers''': some themes show ScreenEvaluationStage (Results on actual stage) regards if any player passes or fails the song, and, when Event Mode is disabled, if the player passes FINAL STAGE, EXTRA STAGE or ENCORE EXTRA (or fail the song in ''DDR A''-based themes), the last result is showned and changes to ScreenEvaluationSummary (TOTAL RESULTS), this last can be configurated to support failed songs due to ZeroDivitionError during a count.
 
 === Evaluation ===
-* '''NO PLAY''': Song/course not played
+* '''NO PLAY''': Song/course not played, or use any setting that disables score saves.
 * '''FAILED''': Fail the song/course
 * '''ASSIST CLEAR''': Clear the song/course using NO HOLDS/REMOVE options
 * '''CLEAR''': Clear the song/course without using NO HOLDS/REMOVE options
