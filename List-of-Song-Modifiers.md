@@ -202,7 +202,7 @@ Attack Mines: Hitting negative notes adds a random modifier during gameplay that
 | 4 LIVES (Only on some themes) | Battery + 4 lives | The song ends on 4 missteps. This is an option for advanced players. Count as HARD CLEAR. |
 | RISKY (Only on some themes) | Battery + 1 life | Getting a single misstep will fail the song. Count as HARD CLEAR. |
 
-**Note**: Some themes have this option in Player Options instead of Song Options, and some themes enable hard clear. Also, may change the options depending on theme. FLARE GAUGE levels are not implemented yet.
+**Note**: Some themes have this option in Player Options instead of Song Options, and some themes enable hard clear. Also, may change the options depending on theme. FLARE GAUGE levels (all based on PRESSURE Gauge Drain) are not implemented yet.
 
 ## Gauge Drain
 
