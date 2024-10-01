@@ -22,14 +22,14 @@ The standard 4-column dance game, as popularized by franchises such as _Dance Da
 
 This mode uses SM, SSC (on SSC and 5.x branch), SMA (on AMX and 5.x branch), or DWI chart files.
 
-There is Single (4key), Double (8key), or Versus (2 players, 4key each) styles, Solo (6key) and Couple optional.
+There is Single (4key) or Double (8key) styles, or Duo Mode (2 players, 4key each), Threepanel, Solo (6key) and Couple styles optional.
 
 | Style | StepsType | Description |
 | ----- | --------- | ----------- |
 | Single | Dance_Single | Your normal 4 panel dance mode. |
 | Double | Dance_Double | Both P1 & P2 pads are used for one player. |
 | Solo | Dance_Solo | 4-panel, except with additional top-left and top-right columns. Due to its origins from a _DDR_ spin-off with 1-player cabinets, and other limitations, this mode can only be played by a single player. |
-| Couple | Dance_Couple |  One chart, but P1 & P2 have different steps. The playing fields are kept separate. (You can think of this like old IIDX doubles or 'duel' custom charts in other rhythm games) |
+| Couple | Dance_Couple | One chart, but P1 & P2 have different steps. The playing fields are kept separate. (You can think of this like old IIDX doubles or 'duel' custom charts in other rhythm games) |
 | Threepanel | Dance_Threepanel | Like Single, but the down arrow isn't used. |
 | Routine | Dance_Routine | It's like Couple in that it's for two players, but the notefield is adjusted to a doubles width and charts can feature crossovers between pads. |
 
@@ -88,11 +88,11 @@ This mode uses BMS chart files for songs and all are keysounded.
 | Style | StepsType | Description |
 | ----- | --------- | ----------- |
 | single5 | Bm_Single5 | 5-keys single game mode |
-| versus5 | Bm_Versus5 | Unknown, might be the beat equivalent to Couple? |
+| versus5 | Bm_Versus5 | One chart, but P1 & P2 have different 5-keys notes. The playing fields are kept separate. |
 | double5 | Bm_Double5 | 5-keys double game mode (Both sides are used). |
 | single7 | Bm_Single7 | 7-keys single game mode (Turntable key is near screen edge) |
 | double7 | Bm_Double7 | 7-keys double game mode (Both sides are used). |
-| versus7 | Bm_Versus7 | Unknown (see versus5) |
+| versus7 | Bm_Versus7 | One chart, but P1 & P2 have different 7-keys notes. The playing fields are kept separate. (see versus5) |
 
 Contrary to their names the styles each have an additional turntable 'key', except for doubles having two. A turntable key is splitted on turn left and turn right. Note: Multi-Spin Scratch charts are unimplemented.
 
