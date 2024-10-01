@@ -24,8 +24,8 @@ Some themes uses this default mode and don't be changed, and some themes use dif
 === Evaluation ===
 * '''NO PLAY''': Song/course not played, or use any setting that disables score saves.
 * '''FAILED''': Fail the song/course
-* '''ASSIST CLEAR''': Clear the song/course using NO HOLDS/REMOVE options
-* '''CLEAR''': Clear the song/course without using NO HOLDS/REMOVE options
+* '''ASSIST CLEAR''': Clear the song/course using NO HOLDS/NO MINES/REMOVE options
+* '''CLEAR''': Clear the song/course without using NO HOLDS/NO MINES/REMOVE options
 * '''HARD CLEAR''': Clear the song/course using PRESSURE/SUDDENDEATH/BATTERY/4 LIVES/RISKY options
 * '''FULL COMBO''': Clear the song/course with FULL COMBO
 * '''ALL W1''': Clear the song/course with ''W1-only'' judges (marked as ''Fantastic'' on default themes of the 5.x branch) and displays the maximum score.
