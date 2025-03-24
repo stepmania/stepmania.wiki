@@ -199,7 +199,7 @@ Attack Mines: Hitting negative notes adds a random modifier during gameplay that
 | ----------- | ------------- | ----------- |
 | NORMAL | Bar | Normal lifebar type. Known as "Normal" on _DDR_ series. |
 | FLOATING FLARE (Only on some SM5 variants) | Bar + FLARE EX (downing to I) | Don't recover life upon scoring well. Failing with the higher FLARE gauge you will continue with the lower one. Clearing the song obtains the higher FLARE gauge badge. |
-| FLARE (Only on some SM5 variants) | Bar + FLARE (levels I to IX) | Don't recover life upon scoring well. Any W3 or poor will lose your life. Splitted in nine levels. Clearing the song obtains a badge. |
+| FLARE (Only on some SM5 variants) | Bar + FLARE (levels I to IX) | Don't recover life upon scoring well. Any W3 or poor will lose your life. Splitted in nine levels. Clearing the song obtains any FLARE badge. |
 | FLARE EX (Only on some SM5 variants) | Bar + FLARE EX | Don't recover life upon scoring well. Any W2 or poor will lose your life. Clearing the song obtains the FLARE EX badge. |
 | Battery | Battery | Getting any misstep you lose a life. If you run out of lives, you fail the song. Count as HARD CLEAR. |
 | 4 LIVES (Only on some themes) | Battery + 4 lives | The song ends on 4 missteps. This is an option for advanced players. Count as HARD CLEAR. |
