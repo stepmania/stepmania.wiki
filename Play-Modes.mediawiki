@@ -32,6 +32,8 @@ Some themes uses this default mode and don't be changed, and some themes use dif
 
 Grades can be applied (exc. in NO PLAY).
 
+FLARE GAUGE badges can be applied if you clear the song/course using FLARE I-EX options (exc. in NO PLAY and FAILED).
+
 == Rave / Battle ==
 Battle against another player or a CPU. Only SINGLE charts are used. A gauge at the top determines who is winning or losing, and a gauge at the bottom fills up as you hit notes. When the gauge is full an attack modifier is temporarily applied to the opposite player. A draw can be happenned.
 
