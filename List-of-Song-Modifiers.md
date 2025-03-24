@@ -70,7 +70,7 @@ Invert: The receptors are inverted. (Down, Left, Right, Up)
 
 Flip: the receptors are flipped. (Right, Up, Down, Left)
 
-## APPAREANCE
+## NOTES APPAREANCE
 
 Visible: Notes are completely visible.
 
@@ -92,7 +92,7 @@ Hidden+: Cover the top half (or bottom half, in case of reverse option enabled o
 
 StealthPastReceptors: Exactly what it says on the tin (5.1 only)
 
-## TURN
+## NOTES PLACEMENT
 
 (This changes the notes themselves instead of how they appear)
 
@@ -198,11 +198,13 @@ Attack Mines: Hitting negative notes adds a random modifier during gameplay that
 | Name | Function name | Description |
 | ----------- | ------------- | ----------- |
 | NORMAL | Bar | Normal lifebar type. Known as "Normal" on _DDR_ series. |
+| FLARE (Only on some SM5 variants) | Bar + FLARE | Don't recover life upon scoring well. Any W3 or poor will lose your life. Splitted in nine levels. |
+| FLARE EX (Only on some SM5 variants) | Bar + FLARE EX | Don't recover life upon scoring well. Any W2 or poor will lose your life. |
 | Battery | Battery | Getting any misstep you lose a life. If you run out of lives, you fail the song. Count as HARD CLEAR. |
 | 4 LIVES (Only on some themes) | Battery + 4 lives | The song ends on 4 missteps. This is an option for advanced players. Count as HARD CLEAR. |
 | RISKY (Only on some themes) | Battery + 1 life | Getting a single misstep will fail the song. Count as HARD CLEAR. |
 
-**Note**: Some themes have this option in Player Options instead of Song Options, and some themes enable hard clear. Also, may change the options depending on theme. FLARE GAUGE levels (all based on PRESSURE Gauge Drain) are not implemented yet.
+**Note**: Some themes have this option in Player Options instead of Song Options, and some themes enable hard clear. Also, may change the options depending on theme.
 
 ## Gauge Drain
 
