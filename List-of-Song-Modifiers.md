@@ -212,7 +212,7 @@ Attack Mines: Hitting negative notes adds a random modifier during gameplay that
 | Name | Function name | Description |
 | ----------- | ------------- | ----------- |
 | NORMAL | Normal-Drain | Self explanatory. |
-| PRESSURE | NoRecover | Don't recover life upon scoring well. Count as HARD CLEAR. |
+| PRESSURE | NoRecover | Don't recover life upon scoring well. Less stricter than the FLARE GAUGE levels. Count as HARD CLEAR. |
 | Sudden Death | SuddenDeath | Same as Battery + 1 life (RISKY on _DDR_ series). Getting any misstep will result in instant stage failure. Count as HARD CLEAR. |
 
 **Note**: Some versions/variants implement custom LIFE GAUGE changes that alterate PRESSURE and SUDDENDEATH in the _Preferences.ini_ or _stepmania.ini_ on earlier versions, that may be changed by the user.
