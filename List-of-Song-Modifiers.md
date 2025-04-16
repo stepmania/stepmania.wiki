@@ -198,9 +198,9 @@ Attack Mines: Hitting negative notes adds a random modifier during gameplay that
 | Name | Function name | Description |
 | ----------- | ------------- | ----------- |
 | NORMAL | Bar | Normal lifebar type. Known as "Normal" on _DDR_ series. |
-| FLOATING FLARE (Only on some SM5 variants) | Bar + FLARE EX (downing to I) | Don't recover life upon scoring well. Failing with the higher FLARE gauge you will continue with the lower one. Clearing the song obtains the higher FLARE gauge badge. |
-| FLARE (Only on some SM5 variants) | Bar + FLARE (levels I to IX) | Don't recover life upon scoring well. Any W3 or poor will lose your life. Splitted in nine levels. Clearing the song obtains any FLARE badge. |
-| FLARE EX (Only on some SM5 variants) | Bar + FLARE EX | Don't recover life upon scoring well. Any W2 or poor will lose your life. Clearing the song obtains the FLARE EX badge. |
+| FLOATING FLARE (Only on some SM5 forks) | Bar + FLARE EX (downing to I) | Don't recover life upon scoring well. Failing with the higher FLARE gauge you will continue with the lower one. Clearing the song obtains the higher FLARE gauge badge. |
+| FLARE (Only on some SM5 forks) | Bar + FLARE (levels I to IX) | Don't recover life upon scoring well. Any W3 or poor will lose your life. Splitted in nine levels. Clearing the song obtains any FLARE badge. |
+| FLARE EX (Only on some SM5 forks) | Bar + FLARE EX | Don't recover life upon scoring well. Any W2 or poor will lose your life. Clearing the song obtains the FLARE EX badge. |
 | Battery | Battery | Getting any misstep you lose a life. If you run out of lives, you fail the song. Count as HARD CLEAR. |
 | 4 LIVES (Only on some themes) | Battery + 4 lives | The song ends on 4 missteps. This is an option for advanced players. Count as HARD CLEAR. |
 | RISKY (Only on some themes) | Battery + 1 life | Getting a single misstep will fail the song. Count as HARD CLEAR. |
@@ -215,7 +215,7 @@ Attack Mines: Hitting negative notes adds a random modifier during gameplay that
 | PRESSURE | NoRecover | Don't recover life upon scoring well. Less stricter than the FLARE GAUGE levels. Count as HARD CLEAR. |
 | Sudden Death | SuddenDeath | Same as Battery + 1 life (RISKY on _DDR_ series). Getting any misstep will result in instant stage failure. Count as HARD CLEAR. |
 
-**Note**: Some versions/variants implement custom LIFE GAUGE changes that alterate PRESSURE and SUDDENDEATH in the _Preferences.ini_ or _stepmania.ini_ on earlier versions, that may be changed by the user.
+**Note**: Some versions/forks implement custom LIFE GAUGE changes that alterate PRESSURE and SUDDENDEATH in the _Preferences.ini_ or _stepmania.ini_ on earlier versions, that may be changed by the user.
 
 ## Battery Lives
 
