@@ -78,6 +78,8 @@ Hidden: Notes become invisible 3/4ths of the way before reaching the receptors. 
 
 Sudden: Notes are invisible, then become visible 1/4th of the way towards the receptors. ATTACKS: Visibility range can be adjusted with an argument.
 
+Constant: Same as Sudden, but visibility range can be adjusted with an argument.
+
 Stealth: Notes are completely invisible.
 
 Blink: Notes flash between visible and invisible.
