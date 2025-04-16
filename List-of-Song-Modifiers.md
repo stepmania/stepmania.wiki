@@ -78,7 +78,7 @@ Hidden: Notes become invisible 3/4ths of the way before reaching the receptors. 
 
 Sudden: Notes are invisible, then become visible 1/4th of the way towards the receptors. ATTACKS: Visibility range can be adjusted with an argument.
 
-Constant: Same as Sudden, but visibility range can be adjusted with an argument (Only on some SM5 forks).
+Constant: Same as Sudden, but visibility range can be adjusted with an argument without requering the #ATTACKS value (Only on some SM5 forks).
 
 Stealth: Notes are completely invisible.
 
