@@ -204,8 +204,8 @@ Attack Mines: Hitting negative notes adds a random modifier during gameplay that
 | FLARE (Only on some SM5 forks) | Bar + FLARE (levels I to IX) | The life gauge does not recover, and it decreases on W3 or lower ratings (Also considers Let Go and Hit Mine). Splitted in nine levels. Clearing the song obtains any FLARE badge. |
 | FLARE EX (Only on some SM5 forks) | Bar + FLARE EX | The life gauge does not recover, and it decreases on W2 or lower ratings (Also considers Let Go and Hit Mine). Clearing the song obtains the FLARE EX badge. |
 | Battery | Battery | Getting any misstep you lose a life. If you run out of lives, you fail the song. Count as HARD CLEAR. |
-| 4 LIVES (Only on some themes) | Battery + 4 lives | The song or course ends on 4 missteps. This is an option for advanced players. Count as HARD CLEAR. |
-| RISKY (Only on some themes) | Battery + 1 life | Getting a single misstep will fail the song. Count as HARD CLEAR. |
+| 4 LIVES (Only on some themes) | Battery + 4 lives | The song or course ends on 4 or more missteps. This is an option for advanced players. Count as HARD CLEAR. |
+| RISKY (Only on some themes) | Battery + 1 life | Getting a single misstep will fail the song or course. Count as HARD CLEAR. |
 
 **Note**: Some themes have this option in Player Options instead of Song Options, and some themes enable hard clear. Also, may change the options depending on theme.
 
