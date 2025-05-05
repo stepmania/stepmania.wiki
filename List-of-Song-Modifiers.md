@@ -188,7 +188,7 @@ Holds To Rolls: All holds are changed by rolls.
 
 Off: Removes negative notes. Count as ASSIST CLEAR.
 
-On (Default): Negative notes (as mines or SHOCK ARROWS) are present. Hitting negative note drains the LIFE GAUGE or removes a life in battery modes.
+On (Default): Negative notes (as mines or SHOCK ARROWS) are present. Hitting negative note drains the LIFE GAUGE or removes a life in battery modes and, in some themes, breaks your combo.
 
 Additive: Some tap notes are turned to negative notes, some negative notes are added at the end of holds.
 
