@@ -200,11 +200,11 @@ Attack Mines: Hitting negative notes adds a random modifier during gameplay that
 | Name | Function name | Description |
 | ----------- | ------------- | ----------- |
 | NORMAL | Bar | Normal lifebar type. Known as "Normal" on _DDR_ series. |
-| FLOATING FLARE (Only on some SM5 forks) | Bar + FLARE EX (downing to I) | Don't recover life upon scoring well. Failing with the higher FLARE gauge you will continue with the lower one. Clearing the song obtains the higher FLARE gauge badge. |
-| FLARE (Only on some SM5 forks) | Bar + FLARE (levels I to IX) | Don't recover life upon scoring well. Any W3 or poor will lose your life. Splitted in nine levels. Clearing the song obtains any FLARE badge. |
-| FLARE EX (Only on some SM5 forks) | Bar + FLARE EX | Don't recover life upon scoring well. Any W2 or poor will lose your life. Clearing the song obtains the FLARE EX badge. |
+| FLOATING FLARE (Only on some SM5 forks) | Bar + floating-flare | Don't recover life upon scoring well. This gauge starts at FLARE EX and when that gauge is empty, it switches to a gauge of a lower level until it reaches FLARE I. Clearing the song obtains the higher FLARE gauge badge. |
+| FLARE (Only on some SM5 forks) | Bar + FLARE (levels I to IX) | The life gauge does not recover, and it decreases on W3 or lower ratings (Also considers Let Go and Hit Mine). Splitted in nine levels. Clearing the song obtains any FLARE badge. |
+| FLARE EX (Only on some SM5 forks) | Bar + FLARE EX | The life gauge does not recover, and it decreases on W2 or lower ratings (Also considers Let Go and Hit Mine). Clearing the song obtains the FLARE EX badge. |
 | Battery | Battery | Getting any misstep you lose a life. If you run out of lives, you fail the song. Count as HARD CLEAR. |
-| 4 LIVES (Only on some themes) | Battery + 4 lives | The song ends on 4 missteps. This is an option for advanced players. Count as HARD CLEAR. |
+| 4 LIVES (Only on some themes) | Battery + 4 lives | The song or course ends on 4 missteps. This is an option for advanced players. Count as HARD CLEAR. |
 | RISKY (Only on some themes) | Battery + 1 life | Getting a single misstep will fail the song. Count as HARD CLEAR. |
 
 **Note**: Some themes have this option in Player Options instead of Song Options, and some themes enable hard clear. Also, may change the options depending on theme.
