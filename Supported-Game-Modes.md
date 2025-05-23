@@ -17,6 +17,8 @@ Quick navigation:
 - [karaoke](#karaoke)
 - [Maniax](#maniax)
 
+**Some themes and modes can switch styles (from SINGLE to DOUBLE if only one player is available).**
+
 ## Dance
 The standard 4-column dance game, as popularized by franchises such as _Dance Dance Revolution_ and _In the Groove_, with columns corresponding to the four cardinal directions.
 
