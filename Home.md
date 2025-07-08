@@ -6,6 +6,8 @@ StepMania can also be used with dance game cabinets, and has been used as the ba
 
 Hey, listen!
 ------------
+This Project is currently considered Abandonware, as the last PR was Nov 14, 2022.  Anyone willing to work on this should keep that in mind.
+
 The docs need a TON of work! Please ask on the forums and suggest anything you think should be in here. We devs know way too much detailed technical stuff and it's hard to pick up what people actually want to know - so any requests for documentation are really welcomed.
 
 
