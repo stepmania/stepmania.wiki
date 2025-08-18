@@ -15,7 +15,7 @@ Unless otherwise specified, all functions are assumed to take (float) value, (fl
 | ----------- | ------------- | ----------- |
 | Speed Rate | XMod | (default) Change the speed of arrows by a decimal value. Possible maximum HI-SPEED is 10x on some themes and 8x on most themes. (Default: 1x, Usually have x1, x0.5, x0.25, x0.1 or x0.05 increments on some themes) |
 | Constant Speed | CMod | Short for "Constant Mod", this allows you to set a constant speed for arrows. The song bpm, speed changes and stops are ignored. Count as NO PLAY in some themes. |
-| Real Speed | MMod | Set a maximum HI-SPEED for arrows based on the song's DISPLAYBPM. If a song has a variable BPM it will match the maximum BPM. Meaning if your MMod is m600 and the song goes from 150 to 300 bpm, the arrows will have a scroll speed from 300-600. Possible maximum HI-SPEED is m1000 on some themes. |
+| Real Speed | MMod | Short for "Maximum Mod", this allows you to set a maximum speed for arrows based on the song's DISPLAYBPM. If a song has a variable BPM it will match the maximum BPM. Meaning if your Real Speed is m600 and the song goes from 150 to 300 bpm, the arrows will have a scroll speed from 300-600. Stops and delays counts as speed 0. Possible maximum HI-SPEED is m2000 on some themes. |
 | Random Speed | RandomSpeed | Unknown.
 
 ## Perspective
