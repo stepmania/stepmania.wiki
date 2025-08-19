@@ -9,27 +9,7 @@ Plus an additional EXTRA STAGE if:
 * Extra Stage is enabled in the options.
 * the player achieves the theme's requirements to unlock the extra stage. In the default theme an AA on the final stage is required. Themers can choose to make this easier or harder. In some themes, enables EXTRA STAGE STARS to access. In 3.9 era, clearing hard charts on the final stage with an AA is required.
 
-{| class="wikitable"
-|+ EXTRA STAGE STARS
-|-
-! Grade !! Stars
-|-
-| AAA or higher || 3
-|-
-| AA (signs also count) || 2
-|-
-| Other grades || 1
-|-
-| FAILED || 0
-|-
-| Enabling Battery, 4 LIVES or RISKY || 1
-|-
-| Clearing with FULL COMBO || 1
-|-
-| Max stars per stage || 3
-|-
-| Stars Req. to access || 9
-|}
+Using EXTRA STAGE STARS in some themes you gain up to 3 stars. With 9, all stars are used and you are forced to access to EXTRA STAGE. You gain a star only for clear the song. A second star can be obtained if using "battery", 4 LIVES or RISKY options. A third star can be obtained if FULL COMBO is achivied. With AA (signs also count), you gain 2 stars, and with AAA or higher, you gain all 3 stars.
 
 Plus a Special Stage (More commonly known as Encore Extra Stage or One More Extra Stage) if:
 * the player passes the Extra Stage.
