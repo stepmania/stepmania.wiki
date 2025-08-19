@@ -13,9 +13,9 @@ Unless otherwise specified, all functions are assumed to take (float) value, (fl
 
 | Name | Function name | Description |
 | ----------- | ------------- | ----------- |
-| Speed Rate | XMod | (default) Change the speed of arrows by a decimal value. Possible maximum HI-SPEED is 10x on some themes and 8x on most themes. (Default: 1x, Usually have x1, x0.5, x0.25, x0.1 or x0.05 increments on some themes) |
+| Speed Rate | XMod | (default) Change the speed of arrows by a decimal value. Possible maximum Speed Rate is 10x on some themes and 8x on most themes. (Default: 1x, Usually have x1, x0.5, x0.25, x0.1 or x0.05 increments on some themes) |
 | Constant Speed | CMod | Short for "Constant Mod", this allows you to set a constant speed for arrows. The song bpm, speed changes and stops are ignored. Count as NO PLAY in some themes. |
-| Real Speed | MMod | Short for "Maximum Mod", this allows you to set a maximum speed for arrows based on the song's DISPLAYBPM. If a song has a variable BPM it will match the maximum BPM. Meaning if your Real Speed is m600 and the song goes from 150 to 300 bpm, the arrows will have a scroll speed from 300-600. Stops and delays counts as speed 0. Possible maximum HI-SPEED is m2000 on some themes. |
+| Real Speed | MMod | Short for "Maximum Mod", this allows you to set a maximum speed for arrows based on the song's DISPLAYBPM. If a song has a variable BPM it will match the maximum BPM. Meaning if your Real Speed is m600 and the song goes from 150 to 300 bpm, the arrows will have a scroll speed from 300-600. Stops and delays counts as speed 0. Possible maximum speed using Real Speed (or Mmod) is m2000 on some themes. |
 | Random Speed | RandomSpeed | Unknown.
 
 ## Perspective
@@ -38,13 +38,13 @@ Brake: Notes start fast and decelerate towards the receptors.
 
 Wave: Notes speed up and slow down as they go towards the receptors.
 
-Expand: Notes get closer and farther like a spring.
+Expand: Notes get closer and farther like a spring. Some themes only.
 
-Boomerang: Notes fly in from the top (or bottom if reverse), decelerate towards the bottom, then reverse and accelerate back towards the note field.
+Boomerang: Notes fly in from the top (or bottom if reverse), decelerate towards the bottom (or top if reverse), then reverse and accelerate back towards the note field. Some themes only.
 
 ## Scroll Effects
 
-Most effects can be amplified if you use them in the #ATTACKS field in a simfile. They can also be stacked.
+Most effects can be amplified if you use them in the #ATTACKS field in a simfile. They can also be stacked. Some themes only.
 
 Dizzy: The notes spin in their lanes
 
@@ -82,9 +82,9 @@ Constant: Same as Sudden, but visibility range can be adjusted with an argument 
 
 Stealth: Notes are completely invisible.
 
-Blink: Notes flash between visible and invisible.
+Blink: Notes flash between visible and invisible. Some themes only.
 
-RandomVanish: Unknown function.
+RandomVanish: Unknown function. Some themes only.
 
 These two aren't part of StepMania's default, but some custom themes implement them:
 
@@ -154,7 +154,7 @@ Cover: The BGA is darkened.
 
 ## Remove
 
-Removes notes to make the song easier and some themes enable assist clear.
+Removes notes to make the song easier. Count as ASSIST CLEAR.
 
 Little: Removes notes requiring you to hit out of 1/4 beat. Known as CUT on _DDR_ series.
 
@@ -201,13 +201,21 @@ Attack Mines: Hitting negative notes adds a random modifier during gameplay that
 | ----------- | ------------- | ----------- |
 | NORMAL | Bar | Normal lifebar type. Known as "Normal" on _DDR_ series. |
 | FLOATING FLARE (Only on some SM5 forks) | Bar + floating-flare | Don't recover life upon scoring well. This gauge starts at FLARE EX and when that gauge is empty, it switches to a gauge of a lower level until it reaches FLARE I. Clearing the song obtains the higher FLARE gauge badge. |
-| FLARE (Only on some SM5 forks) | Bar + FLARE (levels I to IX) | The life gauge does not recover, and it decreases on W3 or lower ratings (Also considers Let Go and Hit Mine). Splitted in nine levels. Clearing the song obtains any FLARE badge. |
+| FLARE I (Only on some SM5 forks) | Bar + FLARE 1 | The life gauge does not recover, and it decreases on W3 or lower ratings (Also considers Let Go and Hit Mine). Clearing the song obtains FLARE I badge. |
+| FLARE II (Only on some SM5 forks) | Bar + FLARE 2 | The life gauge does not recover, and it decreases on W3 or lower ratings (Also considers Let Go and Hit Mine). Clearing the song obtains FLARE II badge. |
+| FLARE III (Only on some SM5 forks) | Bar + FLARE 3 | The life gauge does not recover, and it decreases on W3 or lower ratings (Also considers Let Go and Hit Mine). Clearing the song obtains FLARE III badge. |
+| FLARE IV (Only on some SM5 forks) | Bar + FLARE 4 | The life gauge does not recover, and it decreases on W3 or lower ratings (Also considers Let Go and Hit Mine). Clearing the song obtains FLARE IV badge. |
+| FLARE V (Only on some SM5 forks) | Bar + FLARE 5 | The life gauge does not recover, and it decreases on W3 or lower ratings (Also considers Let Go and Hit Mine). Clearing the song obtains FLARE V badge. |
+| FLARE VI (Only on some SM5 forks) | Bar + FLARE 6 | The life gauge does not recover, and it decreases on W3 or lower ratings (Also considers Let Go and Hit Mine). Clearing the song obtains FLARE VI badge. |
+| FLARE VII (Only on some SM5 forks) | Bar + FLARE 7 | The life gauge does not recover, and it decreases on W3 or lower ratings (Also considers Let Go and Hit Mine). Clearing the song obtains FLARE VII badge. |
+| FLARE VIII (Only on some SM5 forks) | Bar + FLARE 8 | The life gauge does not recover, and it decreases on W3 or lower ratings (Also considers Let Go and Hit Mine). Clearing the song obtains FLARE VIII badge. |
+| FLARE IX (Only on some SM5 forks) | Bar + FLARE 9 | The life gauge does not recover, and it decreases on W3 or lower ratings (Also considers Let Go and Hit Mine). Clearing the song obtains FLARE IX badge. |
 | FLARE EX (Only on some SM5 forks) | Bar + FLARE EX | The life gauge does not recover, and it decreases on W2 or lower ratings (Also considers Let Go and Hit Mine). Clearing the song obtains the FLARE EX badge. |
 | Battery | Battery | Getting any misstep you lose a life. If you run out of lives, you fail the song or course. Count as HARD CLEAR. |
 | 4 LIVES (Only on some themes) | Battery + 4 lives | The song or course ends on 4 or more missteps. This is an option for advanced players. Count as HARD CLEAR. |
 | RISKY (Only on some themes) | Battery + 1 life | Getting a single misstep will fail the song or course. Count as HARD CLEAR. |
 
-**Note**: Some themes have this option in Player Options instead of Song Options, and some themes enable hard clear. Also, may change the options depending on theme.
+**Note**: Some themes have this option in Player Options instead of Song Options, and some themes enable hard clear. Also, may change the options depending on theme. FLARE GAUGE LEVELS count as normal CLEAR instead of HARD CLEAR (unless if ASSIST modifiers are enabled, modifiers that disqualifying your progress or FULL COMBO is archivied).
 
 ## Gauge Drain
 
