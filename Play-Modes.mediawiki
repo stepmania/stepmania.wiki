@@ -26,7 +26,9 @@ Plus an additional EXTRA STAGE if:
 |-
 | FULL COMBO || 1
 |-
-! Req. to access !! 9
+| Max stars per stage || 3
+|-
+| Stars Req. to access || 9
 |}
 
 Plus a Special Stage (More commonly known as Encore Extra Stage or One More Extra Stage) if:
