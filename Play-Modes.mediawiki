@@ -22,9 +22,9 @@ Plus an additional EXTRA STAGE if:
 |-
 | FAILED || 0
 |-
-| Battery, 4 LIVES and RISKY || 1
+| Enabling Battery, 4 LIVES or RISKY || 1
 |-
-| FULL COMBO || 1
+| Clearing with FULL COMBO || 1
 |-
 | Max stars per stage || 3
 |-
