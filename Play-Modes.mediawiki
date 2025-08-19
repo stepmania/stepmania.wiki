@@ -55,7 +55,7 @@ The same as Nonstop, but the LIFE GAUGE is set to 4 LIVES. LIFE GAUGE is disable
 The same as Nonstop, but play songs until you fail.
 
 == Net Play only modes ==
-If only detects CPU, you are forced to Normal mode. 
+The next play modes only req. net play. If only detects CPU, you are forced to Normal mode. 
 
 '''Note for players''': Additional to (or instead of) the grades, all players can see the win status.
 
@@ -66,5 +66,5 @@ If only detects CPU, you are forced to Normal mode.
 
 
 === In-Store Battle ===
-2-songs play. Same as Arena, but with 2 machines connected at same time. Only SINGLE charts are used when 2-players are present. If only detects CPU, you are forced to Normal mode. Unavailable for now.
+2-songs play. Same as Arena, but with 2 machines connected at same time. Only SINGLE charts are used when 2-players are present. Unavailable for now.
 
