@@ -12,7 +12,7 @@ Plus an additional EXTRA STAGE if:
 
 Plus a Special Stage (More commonly known as Encore Extra Stage or One More Extra Stage) if:
 * the player passes the Extra Stage.
-* the player achieves the theme's requirements to unlock the Special Stage. Usually this is an AA on the Extra Stage, but some themes can disable it.
+* the player achieves the theme's requirements to unlock the Special Stage. Usually this is an AA (or 950.000 points using Supernova2 Scoring system) on the Extra Stage, but some themes can disable it.
 
 When Event Mode is enabled, stages are unlimited and named Event Stage (in some themes, this is renamed EXTRA STAGE, and some DDR themes can be numbered as 1st STAGE, 2nd STAGE, 3rd STAGE, etc.). You are always taken back to the music select after song results, so there is no total results. Extra and Special stage are not accessible.
 
