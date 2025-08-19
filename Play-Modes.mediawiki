@@ -7,7 +7,27 @@ Your regular play mode, normally with 3 stages.
 
 Plus an additional EXTRA STAGE if:
 * Extra Stage is enabled in the options.
-* the player achieves the theme's requirements to unlock the extra stage. In the default theme an AA on the final stage is required, but themes can choose to make this easier or harder or, in some themes, enables STAR SYSTEM to access. In 3.9 era, clearing hard charts on the final stage with an AA is required.
+* the player achieves the theme's requirements to unlock the extra stage. In the default theme an AA on the final stage is required. Themers can choose to make this easier or harder. In some themes, enables EXTRA STAGE STARS to access. In 3.9 era, clearing hard charts on the final stage with an AA is required.
+
+{| class="wikitable"
+|+ EXTRA STAGE STARS
+|-
+! Grade !! Stars
+|-
+| AAA or higher || 3
+|-
+| AA (signs also count) || 2
+|-
+| Other grades || 1
+|-
+| FAILED || 0
+|-
+| Battery, 4 LIVES and RISKY || 1
+|-
+| FULL COMBO || 1
+|-
+! Req. to access !! 9
+|}
 
 Plus a Special Stage (More commonly known as Encore Extra Stage or One More Extra Stage) if:
 * the player passes the Extra Stage.
