@@ -55,12 +55,16 @@ The same as Nonstop, but the LIFE GAUGE is set to 4 LIVES. LIFE GAUGE is disable
 The same as Nonstop, but play songs until you fail.
 
 == Net Play only modes ==
-=== Arena ===
-4-songs play. Same as Rave / Battle, but with up to 4 machines connected at same time. LIFE GAUGE is disabled and set to NORMAL, all players must select the same style and all OPTIONS are enabled (disabling options that disables score saves). The Rave / Battle rule of 3-level gauges are not applicable. Instead, you view the graph area that determines who is winning or losing. Use EX-SCORE or different scoring systems to determinate the winner. Unavailable when 2-players are present. If only detects CPU, you are forced to Normal mode. Unavailable for now.
+If only detects CPU, you are forced to Normal mode. 
 
 '''Note for players''': Additional to (or instead of) the grades, all players can see the win status.
+
+'''Note for themers''': ScreenEvaluationSummary (TOTAL RESULTS) can be edited to shown the player that won the play.
+
+=== Arena ===
+4-songs play. Same as Rave / Battle, but with up to 4 machines connected at same time. LIFE GAUGE is disabled and set to NORMAL, all players must select the same style and all OPTIONS are enabled (disabling options that disables score saves). The Rave / Battle rule of 3-level gauges are not applicable. Instead, you view the graph area that determines who is winning or losing. Use EX-SCORE or different scoring systems to determinate the winner. Unavailable when 2-players are present. Unavailable for now.
+
 
 === In-Store Battle ===
 2-songs play. Same as Arena, but with 2 machines connected at same time. Only SINGLE charts are used when 2-players are present. If only detects CPU, you are forced to Normal mode. Unavailable for now.
 
-'''Note for players''': Additional to (or instead of) the grades, all players can see the win status.
