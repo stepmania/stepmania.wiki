@@ -55,7 +55,7 @@ The same as Nonstop, but the LIFE GAUGE is set to 4 LIVES. LIFE GAUGE is disable
 The same as Nonstop, but play songs until you fail.
 
 == Net Play only modes ==
-The next play modes only req. net play. If only detects CPU, you are forced to Normal mode. 
+The next play modes only req. net play. If only detects CPU, you are forced to Normal mode (or FREE when Event Mode is enabled). 
 
 '''Note for players''': Additional to (or instead of) the grades, all players can see the win status.
 
