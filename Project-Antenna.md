@@ -29,8 +29,8 @@ Tracking of progress related to Antenna is taking place on a [project board](htt
  * Additional features in an app apparently (generating custom “result cards” for posting on social media, etc.)
  * Online events and updates.
  * Online functionality is passive when a machine is online-connected and the user logs in.
- * ARENA mode (since IIDX Cannon Ballers)
- * In-Store Battle (since IIDX BISTROVER)
+ * ARENA mode (since IIDX Cannon Ballers).
+ * In-Store Battle mode (since IIDX BISTROVER, also knowned as SINGLE BATTLE in Sound Voltex).
 
 ## Step ManiaX
  * Seems to involve results screen QR codes and a mobile app.
