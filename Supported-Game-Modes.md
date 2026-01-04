@@ -96,7 +96,7 @@ This mode uses BMS chart files for songs and all are keysounded.
 | double7 | Bm_Double7 | 7-keys double game mode (Both sides are used). |
 | versus7 | Bm_Versus7 | One chart, but P1 & P2 have different 7-keys notes. The playing fields are kept separate. (see versus5) |
 
-Contrary to their names the styles each have an additional turntable 'key', except for doubles having two. A turntable key is splitted on turn left and turn right. Note: Multi-Spin Scratch charts are unimplemented.
+Contrary to their names the styles each have an additional turntable 'key', except for doubles having two. A turntable key is splitted on turn left and turn right. Note: Multi-Spin Scratch charts are unimplemented. Only SINGLE charts are used for BATTLE STYLE.
 
 ## Ez2
 
