@@ -216,7 +216,7 @@ Attack Mines: Hitting negative notes adds a random modifier during gameplay that
 | RISKY (Only on some themes) | Battery + 1 life | Getting a single misstep will fail the song or course. Count as HARD CLEAR. |
 | (not selectable by player) | Bar + GRADE | Used on CLASS courses. |
 
-**Note**: Some themes have this option in Player Options instead of Song Options, and some themes enable hard clear. Also, may change the options depending on theme. FLARE GAUGE LEVELS count as normal CLEAR instead of HARD CLEAR (unless if ASSIST modifiers are enabled, if enables modifiers that disqualifying your progress (counting as NO PLAY) or if FULL COMBO is achivied).
+**Note**: Some themes have this option in Player Options instead of Song Options, and some themes enable hard clear. Also, may change the options depending on theme. Clear the song using FLARE GAUGE LEVELS count as normal CLEAR instead of HARD CLEAR (unless if ASSIST modifiers are enabled, if enables modifiers that disable score saves (counting as NO PLAY) or if FULL COMBO is achivied).
 
 ## Gauge Drain
 
