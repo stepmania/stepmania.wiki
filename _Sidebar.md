@@ -3,7 +3,6 @@
   * [Versions](Versions)
   * [Install Guide](Install-Guide)
   * [Installing on macOS](Installing-on-macOS)
-  * [Nightly Builds](https://github.com/stepmania/stepmania/wiki/Nightly-Builds)
   * [System requirements](Minimum-Requirements)
   * [Supported file formats](File-Formats)
 ## Customizing StepMania
