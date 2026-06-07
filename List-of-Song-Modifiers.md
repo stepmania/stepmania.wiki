@@ -13,7 +13,7 @@ Unless otherwise specified, all functions are assumed to take (float) value, (fl
 
 | Name | Function name | Description |
 | ----------- | ------------- | ----------- |
-| Speed Rate | XMod | (default) Change the speed of arrows by a decimal value. Possible maximum Speed Rate is 10x on some themes and 8x on most themes. (Default: 1x, Usually have x1, x0.5, x0.25, x0.1 x0.05 or x0.01 increments on some themes) |
+| Speed Rate | XMod | (default) Change the speed of arrows by a decimal value. Possible minimum Speed Rate is 0.5x on some themes and 0.25x on most themes. Possible maximum Speed Rate is 10x on some themes and 8x on most themes. (Default: 1x, Usually have x1, x0.5, x0.25, x0.1 x0.05 or x0.01 increments on some themes) |
 | Constant Speed | CMod | Short for "Constant Mod", this allows you to set a constant speed for arrows. The song bpm, speed changes and stops are ignored. Count as NO PLAY in some themes. |
 | Real Speed | MMod | Short for "Maximum Mod", this allows you to set a maximum speed for arrows based on the song's DISPLAYBPM. If a song has a variable BPM it will match the maximum BPM. Meaning if your Real Speed is m600 and the song goes from 150 to 300 bpm, the arrows will have a scroll speed from 300-600. Stops and delays counts as speed 0. Possible maximum speed using Real Speed (or Mmod) is m2000 on some themes. |
 | Random Speed | RandomSpeed | Unknown.
