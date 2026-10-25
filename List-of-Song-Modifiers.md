@@ -46,21 +46,23 @@ Boomerang: Notes fly in from the top (or bottom if reverse), decelerate towards 
 
 Most effects can be amplified if you use them in the #ATTACKS field in a simfile. They can also be stacked. Some themes only.
 
-Dizzy: The notes spin in their lanes
+Dizzy: The notes spin in their lanes.
 
-Twirl: The notes spin in 3D
+Twirl: The notes spin around the Y axis.
+
+Roll: The notes spin around the X axis.
 
 Confusion: The notes and note receptors spin.
 
-Drunk: The notes and note receptors sway to the left and right
+Drunk: The notes and note receptors sway to the left and right.
 
-Beat: The note and note receptors bounce left and right to the beat of the song
+Beat: The note and note receptors bounce left and right to the beat of the song.
 
-Tornado: notes fly in to the left, then to the right as they line up with the receptors
+Tornado: notes fly in to the left, then to the right as they line up with the receptors.
 
-Mini: Makes the notefield small
+Mini: Makes the notefield small.
 
-Big: Makes the notefield big
+Big: Makes the notefield big.
 
 XMode: The notes come in from a certain angle (You probably want to use this with #ATTACK so you can amplify it)
 
@@ -106,7 +108,7 @@ Left: The chart is turn left.
 
 Right: The chart is turn right.
 
-Shuffle: The chart is randomized, but tries to prevent jacks(?).
+Shuffle: The chart is randomized by column.
 
 Cement Mixer/SuperShuffle: The chart is randomized completely.
 
@@ -118,7 +120,15 @@ Wide: Extra jumps on 1/4 beats.
 
 Big: Adds notes on 1/8th beats.
 
-Could someone add descriptions for the rest of the moddifiers in this section please? Thanks.
+Quick: Adds notes on 1/16th beats.
+
+BMRize: Combines Big and Quick.
+
+Skippy: Adds 1/16 notes between 1/4 notes.
+
+Echo: Adds continuous 1/8 notes after a 1/4 note.
+
+Stomp: Extra jumps on any beat.
 
 ## Scroll Direction
 
@@ -126,7 +136,7 @@ Normal: Notes come from bottom to top.
 
 Reverse: Notes come from top to bottom.
 
-Split:
+Split: The left half receptors are upright, and the right half receptors are on the bottom.
 
 Alternate: The orientation of the receptor switches every time, so the first one is upright, the second one is downscroll, the third is up, the fourth is down.
 
@@ -164,9 +174,9 @@ No Hands: Removes notes requiring you to hit three arrows at the same time.
 
 No Quads: Removes notes requiring you to you hit four arrows at the same time.
 
-No Stretch:
+No Stretch: On Double mode only, consolidates jumps that use arrows on both pads into one pad.
 
-No Rolls: Removes roll notes.
+No Rolls: Turns roll notes into holds.
 
 No Lifts: Removes lift notes.
 
